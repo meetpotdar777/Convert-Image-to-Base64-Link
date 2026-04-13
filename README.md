@@ -23,11 +23,11 @@ The tool utilizes the **Base64** encoding scheme. Base64 is used to represent bi
   <img src="PASTE_GENERATED_LINK_HERE">
   ```
 - **In CSS:**
-```css
+  ```css
   .element {
     background-image: url("PASTE_GENERATED_LINK_HERE");
-}
-```
+  }
+  ```
 ## ⚠️ Limitations
 - **File Size:** Base64 strings are roughly 33% larger than the original binary file. It is recommended for small icons or low-resolution images.
 - **Browser Performance:** Extremely large images may cause a slight delay in the browser while generating the string.
