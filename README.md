@@ -1,4 +1,4 @@
-# Image to Link (Base64) Converter
+# 🔗 Image to Link (Base64) Converter
 
 A lightweight, client-side HTML tool that converts any image file into a **Base64 Data URL**. This allows you to embed images directly into HTML, CSS, or JSON without needing to host the image file on a separate server.
 
